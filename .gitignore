@@ -31,3 +31,6 @@ pubspec.lock
 # Test coverage
 coverage/
 .test_coverage.dart
+
+# Example folder related
+example/build/
