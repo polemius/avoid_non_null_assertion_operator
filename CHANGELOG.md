@@ -1,3 +1,7 @@
+## 1.9.0
+
+- **Breaking Change**: Updated custom_lint and analyzer dependencies for Flutter 3.35.1 / Dart 3.9.0 compatibility
+
 ## 1.7.0
 
 - Refactoring
